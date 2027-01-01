@@ -7,7 +7,7 @@ description: "Cours d’Ibtissam Medarhri à l’ENSMR, École Nationale Supéri
 ---
 ## ENSMR, École Nationale Supérieure des Mines de Rabat
 
-Responsable du département Génie industriel depuis 2024, et de la salle de scénarisation des cours (projet MathICs) depuis 2023.
+Responsable de la salle de scénarisation des cours (projet MathICs) depuis 2023. Responsable du département Génie industriel de 2024 à 2026.
 
 ### Mathématiques
 

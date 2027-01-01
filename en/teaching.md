@@ -6,7 +6,7 @@ description: "Courses taught by Ibtissam Medarhri at ENSMR, National School of M
 ---
 ## ENSMR, National School of Mines of Rabat
 
-Head of the Industrial Engineering Department since 2024, and manager of the Course Scenarisation Room (MathICs project) since 2023.
+Manager of the Course Scenarisation Room (MathICs project) since 2023. Head of the Industrial Engineering Department from 2024 to 2026.
 
 ### Mathematics
 
