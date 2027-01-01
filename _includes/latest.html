@@ -1,0 +1,5 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign journals = site.data.publications | where: "type", "journal" -%}
+<ul class="lines">
+{%- for p in journals limit:3 %}{% include line.html p=p %}{% endfor -%}
+</ul>
+<p><a href="{% if lang == "fr" %}{{ '/fr/publications/' | relative_url }}">Voir les {{ site.data.publications.size }} publications{% else %}{{ '/publications/' | relative_url }}">All {{ site.data.publications.size }} publications{% endif %}</a></p>

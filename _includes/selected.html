@@ -1,0 +1,4 @@
+{%- assign selected = site.data.publications | where: "selected", true -%}
+<ul class="lines">
+{%- for p in selected %}{% include line.html p=p cited=true %}{% endfor -%}
+</ul>

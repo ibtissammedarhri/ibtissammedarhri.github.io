@@ -1,0 +1,2 @@
+{%- assign p = include.p -%}{%- assign t = site.data.text[page.lang] | default: site.data.text.en -%}{%- assign cited = site.data.scholar.papers[p.id] -%}
+<li><a href="https://doi.org/{{ p.doi }}" lang="en">{{ p.title }}</a><span><em lang="en">{{ p.venue }}</em>, {{ p.year }}{% if p.rank %} · {{ p.index }} {{ p.rank }}{% endif %}{% if include.cited and cited[0] > 0 %} · {{ t.cited | replace: "#", cited[0] }}{% endif %}</span></li>

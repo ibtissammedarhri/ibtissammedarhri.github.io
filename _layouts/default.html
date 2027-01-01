@@ -1,0 +1,97 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}
+{%- assign base = page.url | remove_first: "/fr" -%}{%- if page.url == "/404.html" %}{% assign base = "/" %}{% endif -%}
+{%- if lang == "fr" -%}{%- assign home = "/fr/" -%}{%- assign other = base -%}{%- assign role = site.role_fr -%}{%- assign affiliation = site.affiliation_fr -%}
+{%- else -%}{%- assign home = "/" -%}{%- assign other = base | prepend: "/fr" -%}{%- assign role = site.role -%}{%- assign affiliation = site.affiliation -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ page.title }}{% unless page.home %} | {{ site.title }}{% endunless %}</title>
+{% seo title=false %}{% if page.home %}
+{% include person.html %}{% endif %}
+<link rel="alternate" hreflang="en" href="{{ base | absolute_url }}">
+<link rel="alternate" hreflang="fr" href="{{ base | prepend: "/fr" | absolute_url }}">
+<link rel="icon" href="{{ '/assets/img/favicon.png' | relative_url }}" sizes="48x48">
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body{% if page.home %} class="home"{% endif %}>
+<a class="skip" href="#content">{{ t.skip }}</a>
+<header class="banner">
+  {%- if page.home %}
+  <h1>{{ site.title }}</h1>
+  <p class="role">{{ role }}</p>
+  <p>{{ affiliation }}</p>
+  {%- else %}
+  <h1>{{ page.heading | default: page.title }}</h1>
+  {%- endif %}
+</header>
+<div class="page">
+  <img class="avatar" src="{{ site.photo | relative_url }}" alt="" width="112" height="112">
+  {%- if page.home %}
+  <script>
+  // On the home page the avatar starts in the banner and moves to the left column while the page scrolls
+  (() => {
+    const root = document.documentElement, banner = document.querySelector('.banner');
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    const move = () => {
+      const p = Math.min(1, Math.max(0, scrollY / (banner.offsetHeight * .8)));
+      root.style.setProperty('--p', calm.matches ? Math.round(p) : 1 - (1 - p) ** 2.5);
+      root.style.setProperty('--fade', Math.max(0, 1 - p * 2.5));
+    };
+    addEventListener('scroll', move, { passive: true });
+    addEventListener('resize', move);
+    move();
+  })();
+  </script>
+  {%- endif %}
+  <div class="profile">
+    <div class="who"{% if page.home %} aria-hidden="true"{% endif %}>
+      <p class="name">{% if page.home %}{{ site.title }}{% else %}<a href="{{ home | relative_url }}">{{ site.title }}</a>{% endif %}</p>
+      <p class="role">{{ role }}</p>
+      <p class="affiliation">{{ affiliation }}</p>
+    </div>
+    <ul class="links">
+      <li class="mail"><a href="mailto:{{ site.email }}">{% include icons/mail.svg %}<span>{{ site.email }}</span></a></li>
+      {%- for l in site.data.links %}
+      {%- capture icon %}icons/{{ l.icon }}.svg{% endcapture %}
+      <li><a href="{{ l.url | escape }}" rel="me">{% include {{ icon }} %}<span>{{ l.name }}</span></a></li>
+      {%- endfor %}
+    </ul>
+    <a class="school" href="{{ site.school_url }}"><img src="{{ '/assets/img/ensmr.png' | relative_url }}" alt="{{ affiliation }}" width="720" height="164"></a>
+  </div>
+  <div class="card">
+    <nav aria-label="Main">
+      <div class="tabs">
+      {%- for tab in site.data.tabs %}
+      {%- assign url = tab.url %}{% if lang == "fr" %}{% assign url = tab.url | prepend: "/fr" %}{% endif %}
+      <a href="{{ url | relative_url }}"{% if url == page.url %} aria-current="page"{% endif %}>{{ tab[lang] }}</a>
+      {%- endfor %}
+      </div>
+      <a class="lang" href="{{ other | relative_url }}" lang="{% if lang == "fr" %}en{% else %}fr{% endif %}">{{ t.switch }}</a>
+    </nav>
+    <main id="content">
+      {{ content }}
+    </main>
+  </div>
+</div>
+<footer>
+  <a class="school" href="{{ site.school_url }}"><img src="{{ '/assets/img/ensmr.png' | relative_url }}" alt="{{ affiliation }}" width="720" height="164"></a>
+  {{ site.title }} · {{ affiliation }}
+</footer>
+<script>
+// On a narrow screen the tabs slide sideways: show the current one
+(() => {
+  const tabs = document.querySelector('.tabs'), now = tabs.querySelector('[aria-current]');
+  if (now) tabs.scrollLeft = now.offsetLeft - tabs.offsetLeft - (tabs.clientWidth - now.offsetWidth) / 2;
+})();
+// Links to other websites open in a new tab
+document.querySelectorAll('a[href^="http"]').forEach(a => {
+  if (a.host !== location.host) { a.target = '_blank'; a.relList.add('noopener'); }
+});
+</script>
+</body>
+</html>

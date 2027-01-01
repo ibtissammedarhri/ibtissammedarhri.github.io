@@ -1,0 +1,109 @@
+en:
+  skip: "Skip to content"
+  contact: "Contact"
+  profiles: "Profiles"
+  switch: "Français"
+  journal: "Journal"
+  conference: "Conference"
+  book: "Book"
+  impact: "Impact factor"
+  cite: "Cite"
+  free_pdf: "Free PDF"
+  search: "Search"
+  placeholder: "Title, author or venue"
+  type: "Type"
+  all_types: "All types"
+  year: "Year"
+  all_years: "All years"
+  order: "Sort by"
+  newest: "Newest first"
+  most_cited: "Most cited"
+  cited: "Citations: #"
+  publications: "publications"
+  of: "of"
+  none: "No publications match. Try fewer words or another year."
+  cite_title: "Citation (APA style)"
+  copy: "Copy"
+  copied: "Copied"
+  by_hand: "Press Ctrl+C or ⌘C"
+  close: "Close"
+  citations: "Citations"
+  h_index: "h-index"
+  i10_index: "i10-index"
+  ranked:
+    JCR: "JCR journal papers"
+    SJR: "SJR journal papers"
+    CORE: "CORE conference papers"
+  other_conferences: "Other conference papers"
+  other_papers: "Other publications"
+fr:
+  skip: "Aller au contenu"
+  contact: "Contact"
+  profiles: "Profils"
+  switch: "English"
+  journal: "Revue"
+  conference: "Conférence"
+  book: "Livre"
+  impact: "Facteur d’impact"
+  cite: "Citer"
+  free_pdf: "PDF gratuit"
+  search: "Rechercher"
+  placeholder: "Titre, auteur ou revue"
+  type: "Type"
+  all_types: "Tous les types"
+  year: "Année"
+  all_years: "Toutes les années"
+  order: "Trier par"
+  newest: "Plus récentes"
+  most_cited: "Plus citées"
+  cited: "Citations : #"
+  publications: "publications"
+  of: "sur"
+  none: "Aucune publication trouvée. Essayez moins de mots ou une autre année."
+  cite_title: "Citation (style APA)"
+  copy: "Copier"
+  copied: "Copié"
+  by_hand: "Appuyez sur Ctrl+C ou ⌘C"
+  close: "Fermer"
+  citations: "Citations"
+  h_index: "Indice h"
+  i10_index: "Indice i10"
+  ranked:
+    JCR: "Articles de revue JCR"
+    SJR: "Articles de revue SJR"
+    CORE: "Communications CORE"
+  other_conferences: "Autres communications"
+  other_papers: "Autres publications"
+
+to_french:
+  - [January, janvier]
+  - [February, février]
+  - [March, mars]
+  - [April, avril]
+  - [May, mai]
+  - [June, juin]
+  - [July, juillet]
+  - [August, août]
+  - [September, septembre]
+  - [October, octobre]
+  - [November, novembre]
+  - [December, décembre]
+  - [online, en ligne]
+  - [Morocco, Maroc]
+  - [Spain, Espagne]
+  - [Italy, Italie]
+  - [Germany, Allemagne]
+  - [Greece, Grèce]
+  - [Malta, Malte]
+  - [Sweden, Suède]
+  - [United Arab Emirates, Émirats arabes unis]
+  - [Egypt, Égypte]
+  - [Turkey, Turquie]
+  - [United Kingdom, Royaume-Uni]
+  - [Muscat, Mascate]
+  - [Pisa, Pise]
+  - [Valletta, La Valette]
+  - [Galicia, Galice]
+  - [Granada, Grenade]
+  - [Gothenburg, Göteborg]
+  - [Dubai, Dubaï]

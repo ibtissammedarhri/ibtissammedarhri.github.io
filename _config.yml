@@ -1,0 +1,22 @@
+title: "Ibtissam Medarhri"
+author: "Ibtissam Medarhri"
+description: "Associate Professor of applied mathematics at ENSMR, the National School of Mines of Rabat, Morocco."
+url: "https://ibtissamme.github.io"
+baseurl: ""
+lang: "en"
+
+role: "Associate Professor"
+role_fr: "Maître de Conférences Habilité"
+affiliation: "ENSMR, National School of Mines of Rabat"
+affiliation_fr: "ENSMR, École Nationale Supérieure des Mines de Rabat"
+school_url: "https://www.enim.ac.ma/"
+email: "medarhri@enim.ac.ma"
+photo: "/assets/img/avatar.svg"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - scripts

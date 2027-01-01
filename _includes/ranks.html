@@ -1,0 +1,18 @@
+{%- comment -%} Big totals with the details above: JCR and SJR journals by quartile, CORE conferences by rank, and the remaining papers {%- endcomment -%}
+{%- assign lang = page.lang | default: "en" -%}{%- assign t = site.data.text[lang] -%}{%- assign pubs = site.data.publications -%}
+{%- assign groups = "JCR,SJR,CORE" | split: "," -%}{%- assign left = pubs.size -%}
+{%- assign journals = pubs | where: "type", "journal" -%}{%- assign oj = journals.size -%}
+<dl class="ranks">
+{%- for g in groups -%}
+{%- assign papers = pubs | where: "index", g -%}{%- assign left = left | minus: papers.size -%}
+{%- if g == "CORE" -%}{%- assign ranks = "A*,A,B,C" | split: "," -%}{%- else -%}{%- assign ranks = "Q1,Q2,Q3,Q4" | split: "," -%}{%- assign oj = oj | minus: papers.size -%}{%- endif -%}
+{%- if papers.size > 0 %}
+<div><dt>{{ t.ranked[g] }}</dt><dd class="total">{{ papers.size }}</dd><dd class="split">
+{%- for r in ranks -%}{%- assign n = papers | where: "rank", r -%}{%- if n.size > 0 -%}<span><b>{{ n.size }}</b> {{ r }}</span> {% endif -%}{%- endfor -%}
+</dd></div>
+{%- endif -%}
+{%- endfor -%}
+{%- if left > 0 %}
+<div><dt>{% if oj == 0 %}{{ t.other_conferences }}{% else %}{{ t.other_papers }}{% endif %}</dt><dd class="total">{{ left }}</dd></div>
+{%- endif %}
+</dl>

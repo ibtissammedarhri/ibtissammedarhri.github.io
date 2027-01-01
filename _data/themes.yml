@@ -1,0 +1,17 @@
+- title_en: "Seawater intrusion and inverse problems"
+  title_fr: "Intrusion marine et problèmes inverses"
+  en: "Modelling how seawater enters coastal aquifers, with mixed finite element methods for confined and unconfined aquifers. Part of this work solves inverse problems, such as identifying an unknown source function."
+  fr: "Modéliser l’entrée de l’eau de mer dans les aquifères côtiers, avec des méthodes d’éléments finis mixtes pour les nappes captives et libres. Une partie de ces travaux résout des problèmes inverses, comme l’identification d’une fonction source inconnue."
+  papers: [medarhri2026seawater, slimani2022mixed, slimani2020source]
+
+- title_en: "Mathematical finance"
+  title_fr: "Mathématiques financières"
+  en: "Estimating volatility and pricing options with numerical methods. This work calibrates volatility models with regularization techniques, recently combined with neural networks."
+  fr: "Estimer la volatilité et évaluer des options par des méthodes numériques. Ces travaux calibrent des modèles de volatilité avec des techniques de régularisation, récemment combinées à des réseaux de neurones."
+  papers: [jraifi2026drift, medarhri2016volatility, aboulaich2014cev]
+
+- title_en: "Machine learning and its applications"
+  title_fr: "Apprentissage automatique et applications"
+  en: "Predicting stock price movements, detecting credit card fraud and planning the maintenance of industrial systems with machine learning."
+  fr: "Prédire les mouvements des cours boursiers, détecter la fraude à la carte bancaire et planifier la maintenance des systèmes industriels par apprentissage automatique."
+  papers: [medarhri2022stock, chekira2026combination, benmansour2026maintenance]

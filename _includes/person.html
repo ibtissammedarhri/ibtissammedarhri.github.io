@@ -1,0 +1,2 @@
+{%- comment -%} Tells search engines that the site is about a person, with the links to the profiles {%- endcomment -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":{{ site.title | jsonify }},"jobTitle":{{ role | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":{{ affiliation | jsonify }}},"url":{{ site.url | jsonify }},"sameAs":{{ site.data.links | map: "url" | jsonify }}}</script>

@@ -1,0 +1,420 @@
+# ---------------------------------------------------------------- Journals
+
+- id: medarhri2026seawater
+  type: journal
+  year: 2026
+  title: "Advancing seawater intrusion modeling: a semi-implicit mixed finite element method with sharp/diffuse interface approach"
+  authors: ["Medarhri, I.", "Farhloul, M.", "Najib, K.", "Zine, A."]
+  venue: "Rendiconti del Circolo Matematico di Palermo Series 2"
+  volume: "75"
+  number: "5"
+  article: "134"
+  issn: "0009-725X"
+  doi: "10.1007/s12215-026-01463-1"
+  index: SJR
+  rank: Q2
+  rank_year: 2025
+
+- id: chekira2026combination
+  type: journal
+  year: 2026
+  title: "Evaluating Ensemble Combination Rules for Credit Card Fraud Detection: An Empirical Study"
+  authors: ["Chekira, C.", "Menaoui, R.", "Medarhri, I.", "Hosni, M.", "Belhaj, Z."]
+  venue: "SN Computer Science"
+  volume: "7"
+  number: "5"
+  article: "517"
+  issn: "2662-995X"
+  doi: "10.1007/s42979-026-05135-w"
+  index: SJR
+  rank: Q2
+  rank_year: 2025
+
+- id: nakhili2026urban
+  type: journal
+  year: 2026
+  title: "Spatio-Temporal Analysis of Urban Expansion and Its Impact on Agricultural Land in the Casablanca Metropolitan Periphery"
+  authors: ["Nakhili, B.", "Chikhaoui, M.", "Hmimsa, Y.", "El Janati, M.", "El Ouadi, I.", "Medarhri, I.", "Hakimi, F."]
+  venue: "Urban Science"
+  volume: "10"
+  number: "4"
+  article: "207"
+  issn: "2413-8851"
+  doi: "10.3390/urbansci10040207"
+  index: SJR
+  rank: Q1
+  rank_year: 2025
+
+- id: benmansour2026maintenance
+  type: journal
+  year: 2026
+  title: "Predictive Maintenance in Industrial Systems Using Machine Learning: A Review"
+  authors: ["Benmansour, O.", "Medarhri, I.", "Hosni, M."]
+  venue: "Statistics, Optimization & Information Computing"
+  volume: "15"
+  number: "4"
+  pages: "2743–2758"
+  issn: "2311-004X"
+  doi: "10.19139/soic-2310-5070-3058"
+  index: SJR
+  rank: Q3
+  rank_year: 2025
+  pdf: "https://www.iapress.org/index.php/soic/article/download/3058/1759"
+
+- id: abia2025fuzzy
+  type: journal
+  year: 2025
+  title: "A Fuzzy Logic-Based Decision Support System for Predicting Entrepreneurial Intention Among Textile Students"
+  authors: ["Abia, N.", "Sadeq, H.", "Medarhri, I.", "Soulhi, A."]
+  venue: "Data and Metadata"
+  volume: "4"
+  article: "1010"
+  issn: "2953-4917"
+  doi: "10.56294/dm20251010"
+
+- id: abia2025modeling
+  type: journal
+  year: 2025
+  title: "Modeling Entrepreneurial Intentions in Moroccan Higher Education: Bridging Academia and Entrepreneurship with Artificial Neural Networks"
+  authors: ["Abia, N.", "Sadeq, H.", "Soulhi, A.", "Medarhri, I."]
+  venue: "Data and Metadata"
+  volume: "4"
+  article: "722"
+  issn: "2953-4917"
+  doi: "10.56294/dm2025722"
+
+- id: hairch2024hydrogen
+  type: journal
+  year: 2024
+  title: "Mathematical modeling of mechanical properties in the permeation of green hydrogen through membrane separation materials"
+  authors: ["Hairch, Y.", "Medarhri, I.", "Jraifi, A.", "Elmlouky, A."]
+  venue: "Mathematical Modeling and Computing"
+  volume: "11"
+  number: "2"
+  pages: "359–372"
+  issn: "2312-9794"
+  doi: "10.23939/mmc2024.02.359"
+  index: SJR
+  rank: Q4
+  rank_year: 2025
+
+- id: khayya2024routing
+  type: journal
+  year: 2024
+  title: "A survey of the vehicle routing problem and its variants: formulations and solutions"
+  authors: ["Khayya, E.", "Medarhri, I.", "Zine, R."]
+  venue: "Mathematical Modeling and Computing"
+  volume: "11"
+  number: "1"
+  pages: "333–343"
+  issn: "2312-9794"
+  doi: "10.23939/mmc2024.01.333"
+  index: SJR
+  rank: Q4
+  rank_year: 2025
+
+- id: ibrihich2024stability
+  type: journal
+  year: 2024
+  title: "Stability of the vector-borne disease model with direct transmission using Boubaker polynomials approach"
+  authors: ["Ibrihich, O.", "Zine, R.", "Louartassi, Y.", "Medarhri, I."]
+  venue: "Mathematical Modeling and Computing"
+  volume: "11"
+  number: "1"
+  pages: "309–318"
+  issn: "2312-9794"
+  doi: "10.23939/mmc2024.01.309"
+  index: SJR
+  rank: Q4
+  rank_year: 2025
+
+- id: touiti2023ecg
+  type: journal
+  year: 2023
+  title: "Feasibility and reliability of whintings scanwatch to record 4-lead Electrocardiogram: A comparative analysis with a standard ECG"
+  authors: ["Touiti, S.", "Medarhri, I.", "Marzouki, K.", "Ngote, N.", "Tazi-Mezalek, A."]
+  venue: "Heliyon"
+  volume: "9"
+  number: "10"
+  article: "e20593"
+  issn: "2405-8440"
+  doi: "10.1016/j.heliyon.2023.e20593"
+  index: SJR
+  rank: Q1
+  rank_year: 2025
+  selected: true
+
+- id: slimani2022mixed
+  type: journal
+  year: 2022
+  title: "Mixed formulation of a stationary seawater intrusion problem in confined aquifers"
+  authors: ["Slimani, S.", "Farhloul, M.", "Medarhri, I.", "Najib, K.", "Zine, A."]
+  venue: "Numerical Algorithms"
+  volume: "91"
+  number: "2"
+  pages: "651–669"
+  issn: "1017-1398"
+  doi: "10.1007/s11075-022-01277-z"
+  index: SJR
+  rank: Q1
+  rank_year: 2025
+  selected: true
+
+- id: slimani2020source
+  type: journal
+  year: 2020
+  title: "Identification of the source function for a seawater intrusion problem in unconfined aquifer"
+  authors: ["Slimani, S.", "Medarhri, I.", "Najib, K.", "Zine, A."]
+  venue: "Numerical Algorithms"
+  volume: "84"
+  number: "4"
+  pages: "1565–1587"
+  issn: "1017-1398"
+  doi: "10.1007/s11075-020-00925-6"
+  index: SJR
+  rank: Q1
+  rank_year: 2025
+  selected: true
+
+- id: jraifi2018drift
+  type: journal
+  year: 2018
+  title: "Calibration of the drift term in stochastic volatility jump-diffusion models using Tikhonov regularization"
+  authors: ["Jraifi, A.", "Aboulaich, R.", "Darouichi, A.", "Medarhri, I.", "Elmouki, I."]
+  venue: "Journal of Advanced Mathematical Studies"
+  volume: "11"
+  number: "2"
+  pages: "282–294"
+
+- id: medarhri2016volatility
+  type: journal
+  year: 2016
+  title: "An alternative algorithm for regularization of noisy volatility calibration in Finance"
+  authors: ["Medarhri, I.", "Aboulaich, R.", "Debit, N."]
+  venue: "Revue Africaine de Recherche en Informatique et Mathématiques Appliquées (ARIMA)"
+  volume: "23"
+  pages: "37–41"
+  issn: "1638-5713"
+  doi: "10.46298/arima.1492"
+
+- id: aboulaich2014cev
+  type: journal
+  year: 2014
+  title: "Stochastic Runge Kutta methods with the constant elasticity of variance (CEV) diffusion model for pricing option"
+  authors: ["Aboulaich, R.", "Jraifi, A.", "Medarhri, I."]
+  venue: "International Journal of Mathematical Analysis"
+  volume: "8"
+  number: "18"
+  pages: "849–856"
+  issn: "1314-7579"
+  doi: "10.12988/ijma.2014.4381"
+
+- id: aboulaich2013volatility
+  type: journal
+  year: 2013
+  title: "Calibration of Volatility: Coupling between alternative regularization strategy and Dupire’s Equation"
+  authors: ["Aboulaich, R.", "Medarhri, I."]
+  venue: "International Journal of Applied Mathematics and Statistics"
+  volume: "42"
+  number: "12"
+  pages: "70–83"
+
+# ---------------------------------------------------------------- Books
+
+- id: medarhri2025applications
+  type: book
+  year: 2025
+  title: "Applications of Numerical Methods"
+  authors: ["Medarhri, I."]
+  publisher: "Noor Publishing"
+  isbn: "978-620-9-08149-1"
+
+- id: medarhri2017volatility
+  type: book
+  year: 2017
+  title: "Numerical Methods for Volatility Estimation and Option Pricing: Numerical Methods in Finance"
+  authors: ["Medarhri, I."]
+  publisher: "Éditions universitaires européennes"
+  isbn: "978-3-8416-7344-2"
+
+# ---------------------------------------------------------------- Conferences
+
+- id: jraifi2026drift
+  type: conference
+  year: 2026
+  title: "Deep Learning Enhanced Drift Calibration in Stochastic Volatility Jump-Diffusion Models: A Tikhonov Regularization Approach with Neural Networks"
+  authors: ["Jraifi, A.", "Medarhri, I.", "El Bouhali, I."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "155–168"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_10"
+
+- id: elkinani2026nasdaq
+  type: conference
+  year: 2026
+  title: "Meta-Ensemble Learning for Predicting NASDAQ Stock Movements: An Empirical Study"
+  authors: ["Elkinani, I.", "Hosni, M.", "Medarhri, I.", "Masrour, T."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "219–240"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_14"
+
+- id: benmansour2026rul
+  type: conference
+  year: 2026
+  title: "Performance Analysis of Machine Learning Models for Remaining Useful Life Prediction Under Different Preprocessing Strategies"
+  authors: ["Benmansour, O.", "Medarhri, I.", "Housni, S.", "Hosni, M."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "47–66"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_4"
+
+- id: doulkifl2026textile
+  type: conference
+  year: 2026
+  title: "Multi-criteria Decision-Making Methods for Sustainability and Circularity in the Textile Industry: A Review"
+  authors: ["Doulkifl, K.", "El Ouadi, I.", "Medarhri, I.", "Masson, D.", "Laguna Salvado, L.", "Merlo, C.", "Saidi, R."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "123–139"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_8"
+
+- id: benelkhadra2026academic
+  type: conference
+  year: 2026
+  title: "Predicting Academic Performance Using Machine Learning: Moroccan Middle School Data"
+  authors: ["Ben El Khadra, N.", "Medarhri, I.", "Lamarti Sefian, M."]
+  venue: "International Conference on Mathematics and Intelligent Systems in Industry (MISI 2025)"
+  event: "Safi, Morocco, 9–10 July 2025"
+  series: "Springer Proceedings in Mathematics & Statistics"
+  volume: "534"
+  pages: "35–45"
+  publisher: "Springer"
+  isbn: "978-3-032-17078-1"
+  doi: "10.1007/978-3-032-17079-8_3"
+
+- id: medarhri2025diversity
+  type: conference
+  year: 2025
+  title: "Constructing Ensembles: A Diversity-Driven Approach with Correlation and Q-Statistics"
+  authors: ["Medarhri, I.", "Chekira, C.", "Hosni, M.", "Carrillo de Gea, J. M."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–6"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10983592"
+
+- id: menaoui2025knn
+  type: conference
+  year: 2025
+  title: "Assessing Single and Ensemble KNN Methods for Estimating Software Testing Effort"
+  authors: ["Menaoui, R.", "Hosni, M.", "Medarhri, I.", "Carrillo de Gea, J. M."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–6"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10983476"
+
+- id: zerhouni2025hydrogen
+  type: conference
+  year: 2025
+  title: "Artificial Intelligence in Hydrogen Energy: A Comprehensive Bibliometric Analysis"
+  authors: ["Zerhouni, J.", "Hosni, M.", "Medarhri, I."]
+  venue: "International Conference for Artificial Intelligence: Applications, Innovation and Ethics (AI2E 2025)"
+  event: "Muscat, Oman, 3–5 February 2025"
+  pages: "1–6"
+  publisher: "IEEE"
+  isbn: "979-8-3315-1373-3"
+  doi: "10.1109/AI2E64943.2025.10982927"
+
+- id: medarhri2024fraud
+  type: conference
+  year: 2024
+  title: "Reviewing Machine Learning Techniques in Credit Card Fraud Detection"
+  authors: ["Medarhri, I.", "Hosni, M.", "Ettalhaoui, M.", "Belhaj, Z.", "Zine, R."]
+  venue: "16th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2024)"
+  event: "Porto, Portugal, 17–19 November 2024"
+  volume: "1"
+  pages: "179–187"
+  publisher: "SciTePress"
+  isbn: "978-989-758-716-0"
+  doi: "10.5220/0013072500003838"
+  index: CORE
+  rank: C
+  pdf: "https://www.scitepress.org/Papers/2024/130725/130725.pdf"
+
+- id: hosni2024testing
+  type: conference
+  year: 2024
+  title: "Software Testing Effort Estimation Based on Machine Learning Techniques: Single and Ensemble Methods"
+  authors: ["Hosni, M.", "Medarhri, I.", "Carrillo de Gea, J. M."]
+  venue: "16th International Conference on Knowledge Discovery and Information Retrieval (KDIR 2024)"
+  event: "Porto, Portugal, 17–19 November 2024"
+  volume: "1"
+  pages: "517–524"
+  publisher: "SciTePress"
+  isbn: "978-989-758-716-0"
+  doi: "10.5220/0013072400003838"
+  index: CORE
+  rank: C
+  pdf: "https://www.scitepress.org/Papers/2024/130724/130724.pdf"
+
+- id: hosni2024ecg
+  type: conference
+  year: 2024
+  title: "Decision Support System Based on Machine Learning Techniques to Diagnosis Heart Disease Using Four-Lead ECG Recordings"
+  authors: ["Hosni, M.", "Medarhri, I.", "Touiti, S.", "Tazi, A. M.", "Ngote, N."]
+  venue: "11th World Conference on Information Systems and Technologies (WorldCIST 2023)"
+  event: "Pisa, Italy, 4–6 April 2023"
+  series: "Lecture Notes in Networks and Systems"
+  volume: "800"
+  pages: "121–130"
+  publisher: "Springer"
+  isbn: "978-3-031-45644-2"
+  doi: "10.1007/978-3-031-45645-9_11"
+  index: CORE
+  rank: C
+
+- id: medarhri2022stock
+  type: conference
+  year: 2022
+  title: "Predicting Stock Market Price Movement using Machine Learning Techniques"
+  authors: ["Medarhri, I.", "Hosni, M.", "Nouisser, N.", "Chakroun, F.", "Najib, K."]
+  venue: "8th International Conference on Optimization and Applications (ICOA 2022)"
+  event: "Sestri Levante, Italy, 6–7 October 2022"
+  pages: "1–5"
+  publisher: "IEEE"
+  isbn: "978-1-6654-7681-2"
+  doi: "10.1109/ICOA55659.2022.9934252"
+  selected: true
+
+- id: medarhri2021mixed
+  type: conference
+  year: 2021
+  title: "Mixed finite element method of a seawater intrusion problem in confined aquifers"
+  authors: ["Medarhri, I.", "Farhloul, M.", "Najib, K.", "Slimani, S.", "Zine, A."]
+  venue: "13th edition of the Journées d’Analyse Numérique et Optimisation (JANO 13)"
+  event: "Khouribga, Morocco, 22–24 February 2021"
+  series: "E3S Web of Conferences"
+  volume: "314"
+  article: "05004"
+  issn: "2267-1242"
+  doi: "10.1051/e3sconf/202131405004"

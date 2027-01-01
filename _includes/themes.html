@@ -1,0 +1,10 @@
+{%- assign lang = page.lang | default: "en" -%}{%- assign title = "title_" | append: lang -%}
+{%- for th in site.data.themes %}
+<h3>{{ th[title] }}</h3>
+<p>{{ th[lang] }}</p>
+<ul class="key-papers">
+{%- for id in th.papers %}{% assign found = site.data.publications | where: "id", id %}{% assign p = found[0] %}
+<li><a href="https://doi.org/{{ p.doi }}" lang="en">{{ p.title }}</a>, {{ p.year }}</li>
+{%- endfor %}
+</ul>
+{%- endfor %}
