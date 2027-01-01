@@ -28,14 +28,4 @@ I received my PhD in applied mathematics in 2015 from the Mohammadia School of E
   <div><dt>Since 2023</dt><dd><strong>Manager of the Course Scenarisation Room</strong>, ENSMR</dd></div>
   <div><dt>Since 2022</dt><dd><strong>Head of the MMSC research team</strong>, LMAID laboratory, ENSMR</dd></div>
   <div><dt>Since 2021</dt><dd><strong>Associate Professor</strong>, ENSMR</dd></div>
-  <div><dt>2017</dt><dd><strong>Visiting Professor</strong>, Sapienza University of Rome, Italy</dd></div>
-  <div><dt>2015 – 2020</dt><dd><strong>Assistant Professor</strong>, ENSMR</dd></div>
-</dl>
-
-## Education
-
-<dl class="timeline">
-  <div><dt>2015</dt><dd><strong>PhD in applied mathematics</strong>, Mohammadia School of Engineering (EMI), Mohammed V University in Rabat. Thesis: <em>Numerical Methods for Volatility Estimation and Option Pricing</em></dd></div>
-  <div><dt>2009</dt><dd><strong>Master’s degree in financial mathematics</strong>, Faculty of Sciences, Mohammed V University in Rabat</dd></div>
-  <div><dt>2007</dt><dd><strong>Bachelor’s degree in applied mathematics</strong>, Faculty of Sciences, Moulay Ismail University, Meknès</dd></div>
 </dl>

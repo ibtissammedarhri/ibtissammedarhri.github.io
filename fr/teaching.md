@@ -26,11 +26,6 @@ Responsable du département Génie industriel depuis 2024, et de la salle de sc�
 - 16 projets de fin d’études en filière Génie industriel
 - 32 projets académiques en filière Génie industriel
 
-## Université Sapienza de Rome, 2017
-
-- Identification et analyse du risque lié à l’air
-- Processus de Poisson et application aux risques naturels
-
 ## Ateliers pour doctorants
 
 - *Méthodologie de rédaction de rapports et gestion des références*, ENSMR, mai 2017

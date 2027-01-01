@@ -25,11 +25,6 @@ Head of the Industrial Engineering Department since 2024, and manager of the Cou
 - 16 final-year projects in the industrial engineering programme
 - 32 academic projects in the industrial engineering programme
 
-## Sapienza University of Rome, 2017
-
-- Identification and analysis of air risk
-- Poisson process and application to natural hazards
-
 ## Workshops for PhD students
 
 - *Methodology of report writing and reference management*, ENSMR, May 2017

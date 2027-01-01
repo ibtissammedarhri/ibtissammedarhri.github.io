@@ -29,14 +29,4 @@ J’ai obtenu mon doctorat en mathématiques appliquées en 2015 à l’École M
   <div><dt>Depuis 2023</dt><dd><strong>Responsable de la salle de scénarisation des cours</strong>, ENSMR</dd></div>
   <div><dt>Depuis 2022</dt><dd><strong>Responsable de l’équipe de recherche MMSC</strong>, laboratoire LMAID, ENSMR</dd></div>
   <div><dt>Depuis 2021</dt><dd><strong>Maître de Conférences Habilité</strong>, ENSMR</dd></div>
-  <div><dt>2017</dt><dd><strong>Professeur invité</strong>, Université Sapienza de Rome, Italie</dd></div>
-  <div><dt>2015 – 2020</dt><dd><strong>Professeur Assistant</strong>, ENSMR</dd></div>
-</dl>
-
-## Formation
-
-<dl class="timeline">
-  <div><dt>2015</dt><dd><strong>Doctorat en mathématiques appliquées</strong>, École Mohammadia d’Ingénieurs (EMI), Université Mohammed V de Rabat. Thèse : <em lang="en">Numerical Methods for Volatility Estimation and Option Pricing</em></dd></div>
-  <div><dt>2009</dt><dd><strong>Master en mathématiques financières</strong>, Faculté des Sciences, Université Mohammed V de Rabat</dd></div>
-  <div><dt>2007</dt><dd><strong>Licence en mathématiques appliquées</strong>, Faculté des Sciences, Université Moulay Ismaïl, Meknès</dd></div>
 </dl>
